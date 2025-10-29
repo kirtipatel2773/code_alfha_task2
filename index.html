@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Lightbox Gallery</title>
+  <link rel="stylesheet" href="image.css">
+</head>
+
+<body>
+
+  <h2>🌿 Image Gallery 🌿</h2>
+
+  <!-- Filter Buttons -->
+  <div class="buttons">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="nature">Nature</button>
+    <button class="filter-btn" data-category="animals">Animals</button>
+    <button class="filter-btn" data-category="city">City</button>
+    <button class="filter-btn" data-category="flowers">Flowers</button>
+    <button class="filter-btn" data-category="toy">Toy</button>
+
+
+  </div>
+
+  <!-- Image Gallery -->
+  <div class="gallery">
+    <!-- Nature -->
+    <img src="All_images/images.jpeg" data-category="nature" alt="Nature 1">
+    <img src="All_images/nature2.jpg" data-category="nature" alt="Nature 2">
+    <img src="All_images/nature3.jpeg" data-category="nature" alt="Nature 3">
+    <img src="All_images/nature4.jpg" data-category="nature" alt="Nature 4">
+
+
+    <!-- Animals -->
+    <img src="All_images/animal1.jpg" data-category="animals" alt="Dog">
+    <img src="All_images/animal2.jpeg" data-category="animals" alt="Bird">
+    <img src="All_images/animal3.jpeg" data-category="animals" alt="Cat">
+    <img src="All_images/animal4.avif" data-category="animals" alt="Cat">
+
+
+    <!-- City -->
+    <img src="All_images/city1.webp" data-category="city" alt="City 1">
+    <img src="All_images/city2.webp" data-category="city" alt="City 2">
+    <img src="All_images/city3.jpeg" data-category="city" alt="City 3">
+    <img src="All_images/city4.jpg" data-category="city" alt="City 4">
+
+    <!-- flowers -->
+    <img src="All_images/flower1.webp" data-category="flowers" alt="flower 1">
+    <img src="All_images/flower2.jpg" data-category="flowers" alt="flower 2">
+    <img src="All_images/flower3.jpg" data-category="flowers" alt="flower 3">
+    <img src="All_images/flower4.jpg" data-category="flowers" alt="flower 4">
+
+    <!-- Toy -->
+    <img src="All_images/toy1.jpg" data-category="toy" alt="">
+    <img src="All_images/toy2.webp" data-category="toy" alt="">
+    <img src="All_images/toy3.jpg" data-category="toy" alt="">
+    <img src="All_images/toy4.jpeg" data-category="toy" alt="">
+
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightboxImg" src="" alt="Big Image">
+    <div class="nav">
+      <button id="prevBtn">⟨ Prev</button>
+      <button id="nextBtn">Next ⟩</button>
+    </div>
+  </div>
+
+  <script src="image.js"></script>
+</body>
+
+</html>
